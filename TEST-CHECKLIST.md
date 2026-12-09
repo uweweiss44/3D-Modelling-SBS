@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 09.12.2026 | Development: 0.56.7.20.11 | Stable: 0.56.7.19
+Stand: 09.12.2026 | Development: 0.56.7.20.12 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -80,3 +80,7 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 5. Stable und Archiv nicht ohne Freigabe ändern. Bei Chatwechsel diese Datei als zentrale Arbeitsgrundlage lesen.
 
 - .20.11: Allgemeine Fenstererhaltung erweitert. Dynamische Fensteröffnungszustände nach Neustart, konsistente Aktualisierung gleichzeitig offener Editoren und vollständige Hervorhebung weiterhin offen; keine Stable-Freigabe.
+
+| P40 | Bemaßungsprüfung: Infotext, gleich breite Ein/Aus-Tasten, aktive Markierung, direkte Aktualisierung ohne Fensterwechsel | OFFEN | .20.12 |
+
+Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere Umstellung separat prüfen.
