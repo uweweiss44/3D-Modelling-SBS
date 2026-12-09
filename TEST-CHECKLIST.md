@@ -9,7 +9,7 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 | P01 | Geometrische Bedingungen anzeigen, erstellen, ändern, deaktivieren | OFFEN | .20 |
 | P02 | Konflikte bei Maßänderung erkennen, betroffene Bedingungen markieren, gültige Korrektur übernehmen | OFFEN | .20 |
 | P03 | Identische Bedingungen erkennen und gezielt deaktivieren | OFFEN | .20 |
-| P04 | Blatt mit mittlerer Maustaste verschieben, auch bei 100 % | NACHPRÜFUNG | .20.3 Fehler, .20.4 Korrektur |
+| P04 | Blatt mit mittlerer Maustaste verschieben, auch bei 100 % | FEHLER (.20.7 erneut bestätigt) | .20.3 Fehler, .20.4 Korrektur |
 | P05 | Blatt mit zwei Fingern verschieben, auch bei 100 % | NACHPRÜFUNG | .20.3 Fehler, .20.4 Korrektur |
 | P06 | Handsymbol: linke Maustaste und ein Finger; Modus ausschalten | OFFEN | .20.4 |
 | P07 | Verschieben ohne unbeabsichtigte Maßänderungen | OFFEN | .20.4 |
@@ -46,6 +46,7 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 - .19: Stable, iPad 13/13 bestätigt. Frühere bestätigte Funktionen bleiben Bestandsschutz; keine pauschale Übertragung auf geänderten Code.
 
 ## Offene Umsetzung / technische Risiken
+- U08 FEHLER: Mittlere Maustaste verschiebt Zeichnungsblatt unter Windows in .20.7 nicht; Browser-Autoscroll und Ereignisverarbeitung prüfen. Korrektur für .20.8 vorgesehen.
 - U07 NACHPRÜFUNG: Gestensteuerung .20.7 überarbeitet; Zweifinger-Zoom und Verschiebung auf iPad praktisch prüfen. (getrennt von Bedienprüfung)
 - U01 TEILWEISE: alle geeigneten Haupt-/Untermenüs unabhängig; bisher nur ausgewählte Fenster.
 - U02 TEILWEISE: dauerhafte Speicherung sämtlicher Fensteröffnungszustände.
