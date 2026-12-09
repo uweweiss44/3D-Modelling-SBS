@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 09.12.2026 | Development: 0.56.7.20.9 | Stable: 0.56.7.19
+Stand: 09.12.2026 | Development: 0.56.7.20.10 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -43,7 +43,12 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 | P32 | Mausdiagnose: Start, Bewegung, Ende, Position und Fehler sichtbar | OFFEN | .20.9 |
 | P33 | Mittlere Maustaste: Pointer- und Mausereignisse, Verschieben und Loslassen | NACHPRÜFUNG | .20.9 |
 
+| P34 | Höhe, Breite, ganzes Blatt einpassen; Seitenverhältnis erhalten | OFFEN | .20.10 |
+| P35 | Automatische Anpassung bei Resize, iPad-Drehung und Toolbar-Änderung | OFFEN | .20.10 |
+| P36 | Aktiver Fit-Modus, Speicherung, manueller Zoom/Pan und unabhängiges 3D | OFFEN | .20.10 |
+
 ## Bereits bestätigt
+- .20.9: PC-Mausrad-Zoom bestätigt; unabhängiger Maustest erkennt mittlere Taste nicht. Vergleich mit anderer Maus offen, App-Ursache nicht abschließend ausgeschlossen.
 - .20.6: Nutzerprüfung 19/19 bestätigt; zusätzlicher Fehler: Zweifinger-Zoom im Zeichnungsblatt auf iPad funktioniert nicht, PC-Mausrad funktioniert. P26 Darstellung bestätigt, Druckprüfung noch offen.
 - .20.5: GitHub Actions Application checks erfolgreich.
 - .20.5: 8/8: Version, keine JS-Fehlermeldung, Aktualisierungsbutton, Versionsprüfung, Meldung aktuelle Version, Cmd+R iPad, Strg+R Windows (nachträglich bestätigt), bisherige Funktionen.
