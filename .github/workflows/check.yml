@@ -16,7 +16,7 @@ jobs:
       - run: node scripts/check.cjs
       - name: Test release without publishing
         run: |
-          node -e "const fs=require('fs');const p='development/index.html';fs.writeFileSync(p,fs.readFileSync(p,'utf8').replaceAll('0.56.7.19','99.99.99'))"
+          node -e "const fs=require('fs');const p='development/index.html';fs.writeFileSync(p,fs.readFileSync(p,'utf8').replaceAll(/0\.56\.7\.\d+/g,'99.99.99'))"
           node scripts/release.cjs 99.99.99
           node scripts/check.cjs
           cmp index.html versions/99.99.99/index.html
