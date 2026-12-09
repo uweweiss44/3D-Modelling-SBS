@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 09.12.2026 | Development: 0.56.7.20.7 | Stable: 0.56.7.19
+Stand: 09.12.2026 | Development: 0.56.7.20.8 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -9,7 +9,7 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 | P01 | Geometrische Bedingungen anzeigen, erstellen, ändern, deaktivieren | OFFEN | .20 |
 | P02 | Konflikte bei Maßänderung erkennen, betroffene Bedingungen markieren, gültige Korrektur übernehmen | OFFEN | .20 |
 | P03 | Identische Bedingungen erkennen und gezielt deaktivieren | OFFEN | .20 |
-| P04 | Blatt mit mittlerer Maustaste verschieben, auch bei 100 % | FEHLER (.20.7 erneut bestätigt) | .20.3 Fehler, .20.4 Korrektur |
+| P04 | Blatt mit mittlerer Maustaste verschieben, auch bei 100 % | NACHPRÜFUNG (.20.8) | .20.3 Fehler, .20.4 Korrektur |
 | P05 | Blatt mit zwei Fingern verschieben, auch bei 100 % | NACHPRÜFUNG | .20.3 Fehler, .20.4 Korrektur |
 | P06 | Handsymbol: linke Maustaste und ein Finger; Modus ausschalten | OFFEN | .20.4 |
 | P07 | Verschieben ohne unbeabsichtigte Maßänderungen | OFFEN | .20.4 |
@@ -37,6 +37,8 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 | P28 | Systemtestfenster verschieben, minimieren, schließen, Position speichern | OFFEN | .20.7 |
 | P29 | Zeichnungsblatt bei offenem Systemtestfenster bedienbar | OFFEN | .20.7 |
 
+| P30 | Mittlere Maustaste: Drag bei 100 % und Zoom, Loslassen, kein Browser-Autoscroll, keine Maßänderung | OFFEN | .20.8 |
+
 ## Bereits bestätigt
 - .20.6: Nutzerprüfung 19/19 bestätigt; zusätzlicher Fehler: Zweifinger-Zoom im Zeichnungsblatt auf iPad funktioniert nicht, PC-Mausrad funktioniert. P26 Darstellung bestätigt, Druckprüfung noch offen.
 - .20.5: GitHub Actions Application checks erfolgreich.
@@ -46,7 +48,7 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 - .19: Stable, iPad 13/13 bestätigt. Frühere bestätigte Funktionen bleiben Bestandsschutz; keine pauschale Übertragung auf geänderten Code.
 
 ## Offene Umsetzung / technische Risiken
-- U08 FEHLER: Mittlere Maustaste verschiebt Zeichnungsblatt unter Windows in .20.7 nicht; Browser-Autoscroll und Ereignisverarbeitung prüfen. Korrektur für .20.8 vorgesehen.
+- U08 NACHPRÜFUNG: .20.8 separate Mausereignisse und Unterdrückung von Browser-Autoscroll; praktische Bestätigung offen.
 - U07 NACHPRÜFUNG: Gestensteuerung .20.7 überarbeitet; Zweifinger-Zoom und Verschiebung auf iPad praktisch prüfen. (getrennt von Bedienprüfung)
 - U01 TEILWEISE: alle geeigneten Haupt-/Untermenüs unabhängig; bisher nur ausgewählte Fenster.
 - U02 TEILWEISE: dauerhafte Speicherung sämtlicher Fensteröffnungszustände.
