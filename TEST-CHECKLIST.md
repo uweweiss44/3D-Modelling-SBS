@@ -9,7 +9,7 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 | P01 | Geometrische Bedingungen anzeigen, erstellen, ändern, deaktivieren | OFFEN | .20 |
 | P02 | Konflikte bei Maßänderung erkennen, betroffene Bedingungen markieren, gültige Korrektur übernehmen | OFFEN | .20 |
 | P03 | Identische Bedingungen erkennen und gezielt deaktivieren | OFFEN | .20 |
-| P04 | Blatt mit mittlerer Maustaste verschieben, auch bei 100 % | NACHPRÜFUNG (.20.8) | .20.3 Fehler, .20.4 Korrektur |
+| P04 | Blatt mit mittlerer Maustaste verschieben, auch bei 100 % | FEHLER (.20.8) | .20.3 Fehler, .20.4 Korrektur |
 | P05 | Blatt mit zwei Fingern verschieben, auch bei 100 % | NACHPRÜFUNG | .20.3 Fehler, .20.4 Korrektur |
 | P06 | Handsymbol: linke Maustaste und ein Finger; Modus ausschalten | OFFEN | .20.4 |
 | P07 | Verschieben ohne unbeabsichtigte Maßänderungen | OFFEN | .20.4 |
@@ -37,7 +37,7 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 | P28 | Systemtestfenster verschieben, minimieren, schließen, Position speichern | OFFEN | .20.7 |
 | P29 | Zeichnungsblatt bei offenem Systemtestfenster bedienbar | OFFEN | .20.7 |
 
-| P30 | Mittlere Maustaste: Drag bei 100 % und Zoom, Loslassen, kein Browser-Autoscroll, keine Maßänderung | OFFEN | .20.8 |
+| P30 | Mittlere Maustaste: Drag bei 100 % und Zoom, Loslassen, kein Browser-Autoscroll, keine Maßänderung | FEHLER (Verschieben ohne Funktion; übrige Teilprüfungen offen) | .20.8 |
 
 ## Bereits bestätigt
 - .20.6: Nutzerprüfung 19/19 bestätigt; zusätzlicher Fehler: Zweifinger-Zoom im Zeichnungsblatt auf iPad funktioniert nicht, PC-Mausrad funktioniert. P26 Darstellung bestätigt, Druckprüfung noch offen.
@@ -48,7 +48,9 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 - .19: Stable, iPad 13/13 bestätigt. Frühere bestätigte Funktionen bleiben Bestandsschutz; keine pauschale Übertragung auf geänderten Code.
 
 ## Offene Umsetzung / technische Risiken
-- U08 NACHPRÜFUNG: .20.8 separate Mausereignisse und Unterdrückung von Browser-Autoscroll; praktische Bestätigung offen.
+- .20.8: Nutzer meldet weiterhin keine Funktion beim Verschieben mit gedrücktem Mausrad. Alle übrigen Prüfpunkte nicht geprüft. Ursache offen.
+- U09 OFFEN: Einheitliche visuelle Kennzeichnung aktiver Funktionen und geöffneter Fenster für nächste Version.
+- U08 FEHLER: .20.8 separate Mausereignisse und Unterdrückung von Browser-Autoscroll; praktische Bestätigung offen.
 - U07 NACHPRÜFUNG: Gestensteuerung .20.7 überarbeitet; Zweifinger-Zoom und Verschiebung auf iPad praktisch prüfen. (getrennt von Bedienprüfung)
 - U01 TEILWEISE: alle geeigneten Haupt-/Untermenüs unabhängig; bisher nur ausgewählte Fenster.
 - U02 TEILWEISE: dauerhafte Speicherung sämtlicher Fensteröffnungszustände.
