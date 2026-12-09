@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 09.12.2026 | Development: 0.56.7.20.5 | Stable: 0.56.7.19
+Stand: 09.12.2026 | Development: 0.56.7.20.6 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -24,9 +24,17 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 | P16 | Maßbezugspunkte per Touch hervorheben | OFFEN | .7.9 |
 | P17 | Aktualisierung bei tatsächlich neuer Version; Abbruch und Offline-Verhalten | OFFEN | .20.5 |
 | P18 | Gesamtregression PC/iPad: Zeichnung, 3D, Schnitte, Maße, Toleranzen, JSON, Undo/Redo, Offline | OFFEN | vor Stable |
-| P19 | Automatische GitHub-Prüfung und Release-Simulation für aktuellen Stand | OFFEN | .20.5 |
+| P19 | Automatische GitHub-Prüfung und Release-Simulation für aktuellen Stand | OFFEN | .20.6 |
+| P20 | Kompakte Überschrift, Infotext aus-/einblenden | OFFEN | .20.6 |
+| P21 | Breite nutzen, rechte Bedienelemente, automatischer Umbruch | OFFEN | .20.6 |
+| P22 | Automatisch/Kompakt/Komfort, Abstände und Touchflächen | OFFEN | .20.6 |
+| P23 | Werkzeugleisten beim Scrollen sichtbar, Zoom oberhalb | OFFEN | .20.6 |
+| P24 | Zeichenfläche maximieren und Bedienleisten wiederherstellen | OFFEN | .20.6 |
+| P25 | Darstellungseinstellungen nach Neustart erhalten | OFFEN | .20.6 |
+| P26 | Zeichnungsblatt und 3D nach Layoutänderung korrekt, Druck ohne Werkzeugleiste | OFFEN | .20.6 |
 
 ## Bereits bestätigt
+- .20.5: GitHub Actions Application checks erfolgreich.
 - .20.5: 8/8: Version, keine JS-Fehlermeldung, Aktualisierungsbutton, Versionsprüfung, Meldung aktuelle Version, Cmd+R iPad, Strg+R Windows (nachträglich bestätigt), bisherige Funktionen.
 - .20.3: 18/21; Fehler: Mausverschiebung, Zweifingerverschiebung, gleichzeitige Haupt-/Untermenüs. Betroffene Tests oben erneut offen.
 - .20.1 und .20.2: Bedienprüfungen bestätigt (19 bzw. 6 Punkte).
