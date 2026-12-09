@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 09.12.2026 | Development: 0.56.7.20.8 | Stable: 0.56.7.19
+Stand: 09.12.2026 | Development: 0.56.7.20.9 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -39,6 +39,10 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 
 | P30 | Mittlere Maustaste: Drag bei 100 % und Zoom, Loslassen, kein Browser-Autoscroll, keine Maßänderung | FEHLER (Verschieben ohne Funktion; übrige Teilprüfungen offen) | .20.8 |
 
+| P31 | Aktive Ansichten, Modi, Fenster und Checkboxen farblich erkennbar | OFFEN | .20.9 |
+| P32 | Mausdiagnose: Start, Bewegung, Ende, Position und Fehler sichtbar | OFFEN | .20.9 |
+| P33 | Mittlere Maustaste: Pointer- und Mausereignisse, Verschieben und Loslassen | NACHPRÜFUNG | .20.9 |
+
 ## Bereits bestätigt
 - .20.6: Nutzerprüfung 19/19 bestätigt; zusätzlicher Fehler: Zweifinger-Zoom im Zeichnungsblatt auf iPad funktioniert nicht, PC-Mausrad funktioniert. P26 Darstellung bestätigt, Druckprüfung noch offen.
 - .20.5: GitHub Actions Application checks erfolgreich.
@@ -49,7 +53,7 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 
 ## Offene Umsetzung / technische Risiken
 - .20.8: Nutzer meldet weiterhin keine Funktion beim Verschieben mit gedrücktem Mausrad. Alle übrigen Prüfpunkte nicht geprüft. Ursache offen.
-- U09 OFFEN: Einheitliche visuelle Kennzeichnung aktiver Funktionen und geöffneter Fenster für nächste Version.
+- U09 NACHPRÜFUNG: Einheitliche visuelle Kennzeichnung aktiver Funktionen und geöffneter Fenster für nächste Version.
 - U08 FEHLER: .20.8 separate Mausereignisse und Unterdrückung von Browser-Autoscroll; praktische Bestätigung offen.
 - U07 NACHPRÜFUNG: Gestensteuerung .20.7 überarbeitet; Zweifinger-Zoom und Verschiebung auf iPad praktisch prüfen. (getrennt von Bedienprüfung)
 - U01 TEILWEISE: alle geeigneten Haupt-/Untermenüs unabhängig; bisher nur ausgewählte Fenster.
