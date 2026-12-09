@@ -1,0 +1,48 @@
+# Zentrale Prüfliste – 3D-Modelling SBS
+Stand: 09.12.2026 | Development: 0.56.7.20.5 | Stable: 0.56.7.19
+
+Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
+
+## Offene Bedienprüfungen (aktuelle Development-Version)
+| ID | Prüfung | Status | Herkunft |
+|---|---|---|---|
+| P01 | Geometrische Bedingungen anzeigen, erstellen, ändern, deaktivieren | OFFEN | .20 |
+| P02 | Konflikte bei Maßänderung erkennen, betroffene Bedingungen markieren, gültige Korrektur übernehmen | OFFEN | .20 |
+| P03 | Identische Bedingungen erkennen und gezielt deaktivieren | OFFEN | .20 |
+| P04 | Blatt mit mittlerer Maustaste verschieben, auch bei 100 % | NACHPRÜFUNG | .20.3 Fehler, .20.4 Korrektur |
+| P05 | Blatt mit zwei Fingern verschieben, auch bei 100 % | NACHPRÜFUNG | .20.3 Fehler, .20.4 Korrektur |
+| P06 | Handsymbol: linke Maustaste und ein Finger; Modus ausschalten | OFFEN | .20.4 |
+| P07 | Verschieben ohne unbeabsichtigte Maßänderungen | OFFEN | .20.4 |
+| P08 | Mausrad, Pinch, Slider, Einpassen, unabhängiger 3D-Zoom nach Änderung | NACHPRÜFUNG | .20.3 bestanden, .20.4 geändert |
+| P09 | Maße nach Zoom und Verschiebung bearbeiten; Werte unverändert durch Navigation | NACHPRÜFUNG | .20.4 |
+| P10 | Schnittsteuerung und Winkelsteuerung gleichzeitig offen | NACHPRÜFUNG | .20.3 |
+| P11 | Geometrische Bedingungen und Bedingungsanalyse gleichzeitig offen | OFFEN | .20.4 |
+| P12 | Geometrische Bedingungen und Bearbeitungsfenster gleichzeitig offen | OFFEN | .20.4 |
+| P13 | Fenster unabhängig verschieben, minimieren, schließen; Vordergrund bei Auswahl | NACHPRÜFUNG | .20.4 |
+| P14 | Andocken, Fensterpositionen speichern, alle Fenster schließen | NACHPRÜFUNG | .20.3 bestanden, .20.4 geändert |
+| P15 | Winkeländerungen rückgängig machen und wiederholen (Regler, Eingabe, Schnellwahl, Reset) | OFFEN | .20.4 |
+| P16 | Maßbezugspunkte per Touch hervorheben | OFFEN | .7.9 |
+| P17 | Aktualisierung bei tatsächlich neuer Version; Abbruch und Offline-Verhalten | OFFEN | .20.5 |
+| P18 | Gesamtregression PC/iPad: Zeichnung, 3D, Schnitte, Maße, Toleranzen, JSON, Undo/Redo, Offline | OFFEN | vor Stable |
+| P19 | Automatische GitHub-Prüfung und Release-Simulation für aktuellen Stand | OFFEN | .20.5 |
+
+## Bereits bestätigt
+- .20.5: 8/8: Version, keine JS-Fehlermeldung, Aktualisierungsbutton, Versionsprüfung, Meldung aktuelle Version, Cmd+R iPad, Strg+R Windows (nachträglich bestätigt), bisherige Funktionen.
+- .20.3: 18/21; Fehler: Mausverschiebung, Zweifingerverschiebung, gleichzeitige Haupt-/Untermenüs. Betroffene Tests oben erneut offen.
+- .20.1 und .20.2: Bedienprüfungen bestätigt (19 bzw. 6 Punkte).
+- .19: Stable, iPad 13/13 bestätigt. Frühere bestätigte Funktionen bleiben Bestandsschutz; keine pauschale Übertragung auf geänderten Code.
+
+## Offene Umsetzung / technische Risiken (getrennt von Bedienprüfung)
+- U01 TEILWEISE: alle geeigneten Haupt-/Untermenüs unabhängig; bisher nur ausgewählte Fenster.
+- U02 TEILWEISE: dauerhafte Speicherung sämtlicher Fensteröffnungszustände.
+- U03 TEILWEISE: schnittbezogene Winkelhistorie; Wechsel zwischen Schnitten darf Historien nicht vermischen.
+- U04 OFFEN: Release-Skript und Speicher-Namensräume prüfen; Development-Schlüssel dürfen bei Stable-Freigabe nicht ungewollt übernommen werden.
+- U05 OFFEN: vollständiger geometrischer Solver und Vorschläge für fehlende Bedingungen; bisher keine vollständige Lösung.
+- U06 OFFEN: Normprüfung und weitere geplante Funktionen (Maß-/Geometriebezüge, GD&T, ISO-Passungen, Kollisionsvermeidung, Prüflisten, Berechnungen, Geometrieelemente, Lernmodus, Druck/PDF). Nicht als implementiert behandeln.
+
+## Verbindlicher Ablauf
+1. Bei jeder Änderung diese Datei mit neuen IDs, Version und betroffenen Regressionstests aktualisieren; bestandene Tests nicht löschen.
+2. Testergebnis mit Datum, Version, Plattform und Beobachtung dokumentieren; nicht getestet ist kein Fehler und kein Erfolg.
+3. Technische Prüfungen von manuellen Bedienprüfungen unterscheiden. Syntaxprüfung ersetzt keinen Browsertest.
+4. Vor Stable: alle release-relevanten offenen Tests abschließen, Fehler beheben, technische Prüfung und Speicherisolation bestätigen, explizite Nutzerfreigabe einholen.
+5. Stable und Archiv nicht ohne Freigabe ändern. Bei Chatwechsel diese Datei als zentrale Arbeitsgrundlage lesen.
