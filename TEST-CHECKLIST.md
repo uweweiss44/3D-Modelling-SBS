@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 09.12.2026 | Development: 0.56.7.20.6 | Stable: 0.56.7.19
+Stand: 09.12.2026 | Development: 0.56.7.20.7 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -13,7 +13,7 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 | P05 | Blatt mit zwei Fingern verschieben, auch bei 100 % | NACHPRÜFUNG | .20.3 Fehler, .20.4 Korrektur |
 | P06 | Handsymbol: linke Maustaste und ein Finger; Modus ausschalten | OFFEN | .20.4 |
 | P07 | Verschieben ohne unbeabsichtigte Maßänderungen | OFFEN | .20.4 |
-| P08 | Mausrad, Pinch, Slider, Einpassen, unabhängiger 3D-Zoom nach Änderung | FEHLER (iPad-Pinch), PC-Mausrad BESTANDEN | .20.3 bestanden, .20.4 geändert |
+| P08 | Mausrad, Pinch, Slider, Einpassen, unabhängiger 3D-Zoom nach Änderung | NACHPRÜFUNG (iPad-Pinch korrigiert), PC-Mausrad erneut testen | .20.3 bestanden, .20.4 geändert |
 | P09 | Maße nach Zoom und Verschiebung bearbeiten; Werte unverändert durch Navigation | NACHPRÜFUNG | .20.4 |
 | P10 | Schnittsteuerung und Winkelsteuerung gleichzeitig offen | NACHPRÜFUNG | .20.3 |
 | P11 | Geometrische Bedingungen und Bedingungsanalyse gleichzeitig offen | OFFEN | .20.4 |
@@ -33,6 +33,10 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 | P25 | Darstellungseinstellungen nach Neustart erhalten | BESTANDEN | .20.6 |
 | P26 | Zeichnungsblatt und 3D nach Layoutänderung korrekt, Druck ohne Werkzeugleiste | OFFEN | .20.6 |
 
+| P27 | Systemtests oberhalb des Blatts, Ausführung und Ergebnisanzahl | OFFEN | .20.7 |
+| P28 | Systemtestfenster verschieben, minimieren, schließen, Position speichern | OFFEN | .20.7 |
+| P29 | Zeichnungsblatt bei offenem Systemtestfenster bedienbar | OFFEN | .20.7 |
+
 ## Bereits bestätigt
 - .20.6: Nutzerprüfung 19/19 bestätigt; zusätzlicher Fehler: Zweifinger-Zoom im Zeichnungsblatt auf iPad funktioniert nicht, PC-Mausrad funktioniert. P26 Darstellung bestätigt, Druckprüfung noch offen.
 - .20.5: GitHub Actions Application checks erfolgreich.
@@ -42,7 +46,7 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 - .19: Stable, iPad 13/13 bestätigt. Frühere bestätigte Funktionen bleiben Bestandsschutz; keine pauschale Übertragung auf geänderten Code.
 
 ## Offene Umsetzung / technische Risiken
-- U07 FEHLER: Zweifinger-Zoom auf iPad wiederherstellen, gemeinsam mit Zweifinger-Verschiebung prüfen; Ursache noch nicht verifiziert. (getrennt von Bedienprüfung)
+- U07 NACHPRÜFUNG: Gestensteuerung .20.7 überarbeitet; Zweifinger-Zoom und Verschiebung auf iPad praktisch prüfen. (getrennt von Bedienprüfung)
 - U01 TEILWEISE: alle geeigneten Haupt-/Untermenüs unabhängig; bisher nur ausgewählte Fenster.
 - U02 TEILWEISE: dauerhafte Speicherung sämtlicher Fensteröffnungszustände.
 - U03 TEILWEISE: schnittbezogene Winkelhistorie; Wechsel zwischen Schnitten darf Historien nicht vermischen.
