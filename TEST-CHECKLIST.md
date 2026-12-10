@@ -109,3 +109,5 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 - .20.16 P46/P47: redundante Schließen-Aktionen entfernt; Pointer-Doppelklick-Fallback für Titelleisten, ESC für vorderstes sichtbares Fenster, Kontextmenü im Vordergrund. Bedienprüfung PC/iPad, Drag, X, ESC, Minimieren, Reset, Resize, versetzte Dialoge und Regression offen. Bestehende Minimierfunktionen unverändert; primärer Dialog hat weiterhin kein Minus.
 
 - .20.16 Rückmeldung: P48 ESC auf iPad schließt laut Nutzer die gesamte App; OS-Verhalten versus App-Handler untersuchen. P49 Minus in keinem Menü sichtbar laut Nutzer; Wiederherstellung ebenfalls offen. P50 eigenes eingefügtes Maß nicht änderbar; steuernd/abgeleitet und Bearbeitungsweg prüfen. P47 PC-Doppelklick noch nicht bestätigt; Soll: Titelleiste zentriert Fenster ohne Blattänderung.
+
+- P47 Nachtest .20.16: Doppelklick linke Maustaste PC BESTANDEN laut Nutzer. iPad .20.15 bereits bestätigt; erneuter iPad-Test .20.16 offen. P48–P50 bleiben offen.
