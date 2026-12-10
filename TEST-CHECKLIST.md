@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 09.12.2026 | Development: 0.56.7.20.12 | Stable: 0.56.7.19
+Stand: 09.12.2026 | Development: 0.56.7.20.13 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -84,3 +84,13 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 | P40 | Bemaßungsprüfung: Infotext, gleich breite Ein/Aus-Tasten, aktive Markierung, direkte Aktualisierung ohne Fensterwechsel | OFFEN | .20.12 |
 
 Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere Umstellung separat prüfen.
+
+## Zeichnungsimport und 3D-Rekonstruktion (Roadmap 0.59)
+- Vorstufe .20.13: Live-Kamera, native Fotoauswahl, Bildimport, Vorschau, Rotation, Kontrast, PNG-Export; lokale Verarbeitung, keine Geometrieänderung.
+- 0.59.1 DXF/SVG; 0.59.2 Vektor-PDF; 0.59.3 Ansichten/Kanten; 0.59.4 einfache 3D-Rekonstruktion; 0.59.5 Maße/Bezüge; 0.59.6 komplexere Geometrien; 0.59.7 Perspektivkorrektur, Zuschnitt, Mehrblatt, Rasterbilder und Kamera-Analyse; 0.59.8 KI/OCR und Handschrift; 0.59.9 Unsicherheiten, Kalibrierung, manuelle Korrektur und Modellübernahme. Keine erfundene Geometrie.
+
+| ID | Prüfung | Status | Version |
+|---|---|---|---|
+| P41 | Kamera starten, Aufnahme, stoppen, verweigerte Berechtigung, Kamera aus bei Fenster schließen/minimieren und Seitenwechsel | OFFEN | .20.13 |
+| P42 | Foto-/Bildimport, Vorschau, Drehung, Kontrast, PNG-Export, Entfernen, ungültige Datei | OFFEN | .20.13 |
+| P43 | PC/iPad, unabhängiges Fenster, bestehendes Modell unverändert, Regression | OFFEN | .20.13 |
