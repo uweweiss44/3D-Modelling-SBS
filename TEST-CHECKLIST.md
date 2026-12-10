@@ -113,3 +113,5 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 - P47 Nachtest .20.16: Doppelklick linke Maustaste PC BESTANDEN laut Nutzer. iPad .20.15 bereits bestätigt; erneuter iPad-Test .20.16 offen. P48–P50 bleiben offen.
 
 - .20.17 P48–P50: sichtbare Minus/Plus/X-Titelsteuerung auch Hauptdialog und Maßkontextmenü, ESC-Ziel korrigiert, abgeleitete eigene Maße öffnen Bezugspunkteditor, treibender Status bei Bezugspunktänderung erhalten. iPadOS-ESC nicht kontrollierbar falls OS Ereignis abfängt. PC/iPad, Maßänderung und Regression offen.
+
+- P51 .20.18 OFFEN: Maßkontextmenü zweizeilig Aktuell/Ursprung; Sperren/Entsperren und Menüaktionen aktualisieren Beschriftung, Verfügbarkeit und Werte anhand aktueller Maßdaten; Position und Scrollzustand erhalten, gelöschtes Maß schließt Menü. PC/iPad und Regression offen. P48–P50 nicht pauschal abgeschlossen.
