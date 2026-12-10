@@ -96,4 +96,6 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 | P43 | PC/iPad, unabhängiges Fenster, bestehendes Modell unverändert, Regression | OFFEN | .20.13 |
 
 - .20.13 iPad: Kamera zweimal erfolgreich, Minimieren stoppt Kamera; erneuter Start hängt bei Berechtigungsanfrage (P41 teilweise bestätigt, Neustart FEHLER).
-- P44 (.20.14 OFFEN): wiederholter Kamerastart nach Minimieren/Schließen/Aufnahme, 15-s-Timeout, Abbruch, native Fotoalternative; tatsächliche iPad-Ursache nicht bestätigt.
+- P44 (.20.14 BESTANDEN – iPad-Wiederholungsprüfung 13/13; Timeout-Auslösung nicht separat geprüft): wiederholter Kamerastart nach Minimieren/Schließen/Aufnahme, 15-s-Timeout, Abbruch, native Fotoalternative; tatsächliche iPad-Ursache nicht bestätigt.
+
+- .20.14 iPad: 13/13 gezielte Bedienprüfungen bestätigt, einschließlich fünf wiederholter Starts/Stopps, Aufnahme, Minimieren, Schließen und nativer Fotoalternative. Keine Anmerkungen. PC, expliziter Timeout-Test und übrige Bildverarbeitung bleiben offen.
