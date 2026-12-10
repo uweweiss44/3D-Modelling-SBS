@@ -115,3 +115,5 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 - .20.17 P48–P50: sichtbare Minus/Plus/X-Titelsteuerung auch Hauptdialog und Maßkontextmenü, ESC-Ziel korrigiert, abgeleitete eigene Maße öffnen Bezugspunkteditor, treibender Status bei Bezugspunktänderung erhalten. iPadOS-ESC nicht kontrollierbar falls OS Ereignis abfängt. PC/iPad, Maßänderung und Regression offen.
 
 - P51 .20.18 OFFEN: Maßkontextmenü zweizeilig Aktuell/Ursprung; Sperren/Entsperren und Menüaktionen aktualisieren Beschriftung, Verfügbarkeit und Werte anhand aktueller Maßdaten; Position und Scrollzustand erhalten, gelöschtes Maß schließt Menü. PC/iPad und Regression offen. P48–P50 nicht pauschal abgeschlossen.
+
+- P52 .20.18: Screenshot PC zeigt JavaScript-Fehler 'ResizeObserver loop completed with undelivered notifications.' sowie horizontale Scrollleiste im Maßkontextmenü. Ursache untersuchen, Größenanpassung stabilisieren und horizontales Überlaufen vermeiden. Zweizeiliger Kopf sichtbar.
