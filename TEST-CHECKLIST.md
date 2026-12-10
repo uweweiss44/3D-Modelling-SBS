@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 10.12.2026 | Development: 0.56.7.20.19 | Stable: 0.56.7.19
+Stand: 10.12.2026 | Development: 0.56.7.20.20 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -128,3 +128,5 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 - P53 .20.19 Phase 1: Nutzer meldet, dass aktiv angewählte Winkelsteuerung nicht vor das Maßkontextmenü gelangt (Screenshot PC). Einheitliche dynamische Stapelreihenfolge für alle Fenster, Aktivierung über Werkzeugleiste und Fensterklick, aktive Hervorhebung prüfen. P39/P53 FEHLER; Korrektur offen.
 
 - Phase 1 .20.19: 24/27 bestanden, 0 ungeprüft, 3 Fehler: P53 Vordergrund, P31 aktive blaue Hervorhebung, P48 iPad ESC. Bestätigt: PC Radzoom/Hand, iPad Pinch/Zweifingerpan/Hand, keine Maßänderung beim Pan, Maßbearbeitung nach Navigation, unabhängiger 3D-Zoom, Touch-Bezugspunkte, gleichzeitige Schnitt-/Winkelsteuerung und Bedingungen/Analyse/Editor, unabhängiges Verschieben, versetztes Öffnen, Positionsspeicherung/Reset, alle schließen, Systemtestfenster verschieben/minimieren/wiederherstellen/schließen und Blatt bedienbar, PC ESC, Fit-Markierung und Speicherung. Mittlere Maustaste separat offen. Korrektur .20.20 vorgesehen; keine Stable-Freigabe.
+
+- .20.20 P53/P31/P48: gemeinsame Stapelreihenfolge, Kontextmenü ohne festen Vorrang, erneute Toolbar-Auswahl bringt geöffnetes Fenster nach vorne statt es zu schließen, blaue Titelleisten und aktiver Rahmen, ESC zusätzlich im Window-Capture. iPadOS-Systemabfang nicht kontrollierbar; praktische Prüfung offen.
