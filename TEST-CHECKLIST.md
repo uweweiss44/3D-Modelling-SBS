@@ -103,3 +103,5 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 - P45 (.20.15 OFFEN): Erstöffnung mittig im Bildschirm, unabhängig von Blattzoom/Pan; Kontextmenü außerhalb transformierter Zeichenfläche, gespeicherte Positionen, Doppelklick, Reset, Resize, versetzte dynamische Dialoge. PC/iPad und Regression offen.
 
 - .20.15 P45: 11/16 bestätigt, 5 offen: Doppelklick-Zentrierung, versetzte Dialoge, Positionsreset, Bildschirmdrehung, Systemtests. Bestätigt: Version, keine JS-Fehler, Haupt-/Unter-/Maßkontextmenü mittig, unabhängig von Blattzoom und Pan, Positionserhalt und Speicherung, unabhängige Menüs, bisherige Funktionen. Separater Fehler: Maßkontextmenü-Aktion Schließen wirkungslos. P46 offen: redundante Schließen-Aktionen bei vorhandenem X entfernen; X und ESC prüfen, Abbrechen/Übernehmen sowie Alle Fenster schließen erhalten.
+
+- P45 Nachtest .20.15: Doppelklick-Zentrierung iPad BESTANDEN, PC linke Maustaste FEHLER (keine Reaktion). P47: plattformübergreifende Doppelklick-Zentrierung korrigieren und erneut prüfen; Ursache noch nicht bestätigt.
