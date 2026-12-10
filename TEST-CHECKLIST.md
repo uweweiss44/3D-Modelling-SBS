@@ -117,3 +117,5 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 - P51 .20.18 OFFEN: Maßkontextmenü zweizeilig Aktuell/Ursprung; Sperren/Entsperren und Menüaktionen aktualisieren Beschriftung, Verfügbarkeit und Werte anhand aktueller Maßdaten; Position und Scrollzustand erhalten, gelöschtes Maß schließt Menü. PC/iPad und Regression offen. P48–P50 nicht pauschal abgeschlossen.
 
 - P52 .20.18: Screenshot PC zeigt JavaScript-Fehler 'ResizeObserver loop completed with undelivered notifications.' sowie horizontale Scrollleiste im Maßkontextmenü. Ursache untersuchen, Größenanpassung stabilisieren und horizontales Überlaufen vermeiden. Zweizeiliger Kopf sichtbar.
+
+- .20.18 Bedienprüfung: 19/20 bestanden, 0 ungeprüft, 1 Fehler (ResizeObserver-Warnung P52). P51 bestätigt: zweizeiliger Kopf, Sperren/Entsperren, sofortige Optionen/Beschriftung, Menü offen, Position/Größe erhalten, Ursprung/Werte, eigene Maße, Allgemeintoleranz, Löschen, Minimieren, Doppelklick, bisherige Funktionen und Systemtests. Horizontale Scrollleiste separat P52 offen. Keine weiteren Anmerkungen.
