@@ -124,3 +124,5 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 - Phase 3: P41–P44 verbleibende PC-, Berechtigungs-, Timeout- und Bildverarbeitungstests.
 - Phase 4: P17, U02/U04, Speicherisolation, Offline, Update und Release-Simulation.
 - Phase 5: P18/P26 Gesamtregression und Druck, explizite Freigabe. P19 aktuelle GitHub-Prüfung .20.19 bestanden; P51/P52 gezielte Bedienprüfungen bestanden. U05/U06 getrennte Entwicklungsaufgaben. Historische Ergebnisse bleiben erhalten.
+
+- P53 .20.19 Phase 1: Nutzer meldet, dass aktiv angewählte Winkelsteuerung nicht vor das Maßkontextmenü gelangt (Screenshot PC). Einheitliche dynamische Stapelreihenfolge für alle Fenster, Aktivierung über Werkzeugleiste und Fensterklick, aktive Hervorhebung prüfen. P39/P53 FEHLER; Korrektur offen.
