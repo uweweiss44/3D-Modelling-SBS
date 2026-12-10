@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 09.12.2026 | Development: 0.56.7.20.13 | Stable: 0.56.7.19
+Stand: 10.12.2026 | Development: 0.56.7.20.19 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -32,21 +32,16 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 | P24 | Zeichenfläche maximieren und Bedienleisten wiederherstellen | BESTANDEN | .20.6 |
 | P25 | Darstellungseinstellungen nach Neustart erhalten | BESTANDEN | .20.6 |
 | P26 | Zeichnungsblatt und 3D nach Layoutänderung korrekt, Druck ohne Werkzeugleiste | OFFEN | .20.6 |
-
 | P27 | Systemtests oberhalb des Blatts, Ausführung und Ergebnisanzahl | OFFEN | .20.7 |
 | P28 | Systemtestfenster verschieben, minimieren, schließen, Position speichern | OFFEN | .20.7 |
 | P29 | Zeichnungsblatt bei offenem Systemtestfenster bedienbar | OFFEN | .20.7 |
-
 | P30 | Mittlere Maustaste: Drag bei 100 % und Zoom, Loslassen, kein Browser-Autoscroll, keine Maßänderung | FEHLER (Verschieben ohne Funktion; übrige Teilprüfungen offen) | .20.8 |
-
 | P31 | Aktive Ansichten, Modi, Fenster und Checkboxen farblich erkennbar | OFFEN | .20.9 |
 | P32 | Mausdiagnose: Start, Bewegung, Ende, Position und Fehler sichtbar | OFFEN | .20.9 |
 | P33 | Mittlere Maustaste: Pointer- und Mausereignisse, Verschieben und Loslassen | NACHPRÜFUNG | .20.9 |
-
 | P34 | Höhe, Breite, ganzes Blatt einpassen; Seitenverhältnis erhalten | OFFEN | .20.10 |
 | P35 | Automatische Anpassung bei Resize, iPad-Drehung und Toolbar-Änderung | OFFEN | .20.10 |
 | P36 | Aktiver Fit-Modus, Speicherung, manueller Zoom/Pan und unabhängiges 3D | OFFEN | .20.10 |
-
 | P37 | Zeichnungsblatt und Unterfenster unabhängig offen, schließen und verschieben | OFFEN | .20.11 |
 | P38 | Andere Funktionsfenster und Maßkontextmenü bleiben offen; keine Doppelung | OFFEN | .20.11 |
 | P39 | Vordergrund, aktive Markierung, alle schließen, Regression gemeinsamer Steuerelemente | OFFEN | .20.11 |
@@ -80,7 +75,6 @@ Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPR�
 5. Stable und Archiv nicht ohne Freigabe ändern. Bei Chatwechsel diese Datei als zentrale Arbeitsgrundlage lesen.
 
 - .20.11: Allgemeine Fenstererhaltung erweitert. Dynamische Fensteröffnungszustände nach Neustart, konsistente Aktualisierung gleichzeitig offener Editoren und vollständige Hervorhebung weiterhin offen; keine Stable-Freigabe.
-
 | P40 | Bemaßungsprüfung: Infotext, gleich breite Ein/Aus-Tasten, aktive Markierung, direkte Aktualisierung ohne Fensterwechsel | OFFEN | .20.12 |
 
 Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere Umstellung separat prüfen.
@@ -123,3 +117,10 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 - P52 .20.19 OFFEN: ResizeObserver schreibt nicht mehr synchron im Callback; framegebündelte Aktualisierung nur bei geänderter Toolbargröße. Maßkontextmenü mit Border-Box, ohne horizontale Buttonränder, Textumbruch und nur vertikalem Scrollen. PC/iPad: Warnungsfreiheit, schmale Fenster, Zoom/Fit, Drehung, Menüaktionen und Systemtests prüfen. P48 und übrige frühere offene Punkte bleiben offen.
 
 - .20.19 P52: Bedienprüfung 20/20 bestanden, keine Fehler oder Anmerkungen. ResizeObserver-Warnung nicht mehr aufgetreten, horizontales Menüscrollen beseitigt, Texte lesbar, vertikales Scrollen, Menüfunktionen, Zoom/Pan/Fit, Browsergröße, iPad-Drehung, Maximierung, Regression und Systemtests bestätigt. GitHub-Prüfung: [{"name":"Application checks","status":"completed","conclusion":"success"}]. Frühere offene Punkte bleiben offen; keine Stable-Freigabe.
+
+## Konsolidierte Nachprüfung vor Stable (.20.19)
+- Phase 1: P05–P09, P10–P14, P16, P27–P29, P31, P36–P39, P45–P49: verbleibende Teilprüfungen für Gesten, Fenster und aktive Zustände. P04/P30/P32/P33 separat mit anderer Maus; P48 iPad ESC weiterhin Fehler/offen.
+- Phase 2: P01–P03, P15, P40, P50 und U03: Bedingungen, Winkelhistorie, Maßabhängigkeiten, Audit und Sperrschutz.
+- Phase 3: P41–P44 verbleibende PC-, Berechtigungs-, Timeout- und Bildverarbeitungstests.
+- Phase 4: P17, U02/U04, Speicherisolation, Offline, Update und Release-Simulation.
+- Phase 5: P18/P26 Gesamtregression und Druck, explizite Freigabe. P19 aktuelle GitHub-Prüfung .20.19 bestanden; P51/P52 gezielte Bedienprüfungen bestanden. U05/U06 getrennte Entwicklungsaufgaben. Historische Ergebnisse bleiben erhalten.
