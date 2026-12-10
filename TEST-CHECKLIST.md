@@ -99,3 +99,5 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 - P44 (.20.14 BESTANDEN – iPad-Wiederholungsprüfung 13/13; Timeout-Auslösung nicht separat geprüft): wiederholter Kamerastart nach Minimieren/Schließen/Aufnahme, 15-s-Timeout, Abbruch, native Fotoalternative; tatsächliche iPad-Ursache nicht bestätigt.
 
 - .20.14 iPad: 13/13 gezielte Bedienprüfungen bestätigt, einschließlich fünf wiederholter Starts/Stopps, Aufnahme, Minimieren, Schließen und nativer Fotoalternative. Keine Anmerkungen. PC, expliziter Timeout-Test und übrige Bildverarbeitung bleiben offen.
+
+- P45 (.20.15 OFFEN): Erstöffnung mittig im Bildschirm, unabhängig von Blattzoom/Pan; Kontextmenü außerhalb transformierter Zeichenfläche, gespeicherte Positionen, Doppelklick, Reset, Resize, versetzte dynamische Dialoge. PC/iPad und Regression offen.
