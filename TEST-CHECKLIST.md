@@ -94,3 +94,6 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 | P41 | Kamera starten, Aufnahme, stoppen, verweigerte Berechtigung, Kamera aus bei Fenster schließen/minimieren und Seitenwechsel | OFFEN | .20.13 |
 | P42 | Foto-/Bildimport, Vorschau, Drehung, Kontrast, PNG-Export, Entfernen, ungültige Datei | OFFEN | .20.13 |
 | P43 | PC/iPad, unabhängiges Fenster, bestehendes Modell unverändert, Regression | OFFEN | .20.13 |
+
+- .20.13 iPad: Kamera zweimal erfolgreich, Minimieren stoppt Kamera; erneuter Start hängt bei Berechtigungsanfrage (P41 teilweise bestätigt, Neustart FEHLER).
+- P44 (.20.14 OFFEN): wiederholter Kamerastart nach Minimieren/Schließen/Aufnahme, 15-s-Timeout, Abbruch, native Fotoalternative; tatsächliche iPad-Ursache nicht bestätigt.
