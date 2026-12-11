@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 10.12.2026 | Development: 0.56.7.20.21 | Stable: 0.56.7.19
+Stand: 10.12.2026 | Development: 0.56.7.20.22 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -165,3 +165,5 @@ Weitere geplante Änderungen .20.21:
 ## Ergänzungen nach Bedienprüfung .20.21 – noch nicht umgesetzt
 18. Verdeckte Kanten im Zeichnungsblatt und 3D-Modell korrekt berechnen und darstellen: sichtbare Volllinien, verdeckte schmale Strichlinien, sichtbare Kanten haben Vorrang, keine internen Zellgrenzen; Neuberechnung bei Drehung, Schnitt und Maßänderung.
 19. Menü Darstellung um Volumenmodell, Drahtmodell und Flächenmodell erweitern; Transparenz für Flächenmodell, sichtbare und verdeckte Kanten getrennt schaltbar, alle Schnittarten unterstützen, Darstellungsart speichern. Einheitliches internes Volumenmodell als geometrische Grundlage; keine unabhängigen Geometrien. Gezielte Bedien- und Regressionstests vor Stable-Freigabe. Umsetzung vor dem Arbeitspaket Änderungshistorie vorgesehen. Programmcode unverändert.
+
+- .20.22: Punkte 18/19 implementiert: analytische projizierte Kantenintervalle anhand Flächengrenzen und Tiefenwechseln, zusammenhängende Strichlinien, sichtbare/verdeckte Kanten getrennt, drei 3D-Darstellungsarten, Transparenz 0–90%, lokale Speicherung. Synthetischer Teilverdeckungstest und JS-Syntax bestanden. Browser-/iPad-Prüfung offen; transparente Darstellung nutzt bisherige Vorderflächen und Tiefensortierung, keine vollständige transparente Mehrschichtdarstellung. Numerische Schnittflächenprüfung weiterhin offen. Änderungshistorie auf .20.23, Bedienkomfort auf .20.24 verschoben; keine Stable-Freigabe.
