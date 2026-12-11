@@ -159,3 +159,5 @@ Weitere geplante Änderungen .20.21:
 17. Automatische Regressionstests für gemeldete Fehlerfälle ergänzen. Schnittgeometrie (Punkt 12) höchste Priorität. Ursachen noch nicht verifiziert. Code unverändert.
 
 - .20.21 Arbeitspaket 1, Punkt 12: toleranzbasierte Vertex-Zuordnung, Unterteilung überlappender Kanten und Unterdrückung koplanarer interner Kanten, mittlere Flächentiefe, Ausschluss vollständig abgeschnittener Zellen vor Flächenerzeugung. Gezielter synthetischer Nahttest und JS-Syntax bestanden. Browserprüfung, numerische Schnittflächenregression und alle Schnittarten noch offen; keine Stable-Freigabe. Punkte 13–17 und Bedienkomfort bleiben offen.
+
+- .20.21 Bedienprüfung Punkt 20: Fehler gemeldet – verdeckte Kanten fehlen bzw. werden im Zeichnungsblatt und 3D-Modell nicht korrekt dargestellt (Screenshots α=30°, β=30°, Gesamtmaße verändert). Quellcode unterdrückt verdeckte Kanten ausdrücklich in Schnittansichten und 3D. Korrektur und erneute Sichtbarkeitsprüfung offen; übrige Prüfpunkte noch nicht formal übermittelt.
