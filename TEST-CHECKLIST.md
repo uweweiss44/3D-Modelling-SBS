@@ -132,3 +132,17 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 - .20.20 P53/P31/P48: gemeinsame Stapelreihenfolge, Kontextmenü ohne festen Vorrang, erneute Toolbar-Auswahl bringt geöffnetes Fenster nach vorne statt es zu schließen, blaue Titelleisten und aktiver Rahmen, ESC zusätzlich im Window-Capture. iPadOS-Systemabfang nicht kontrollierbar; praktische Prüfung offen.
 
 - .20.20 Phase 1 Nachprüfung: 16/17 bestanden, 1 offen (iPad ESC P48, früherer Fehler nicht als behoben bestätigt), 0 neue Fehler. P53 Vordergrund und P31 blaue Hervorhebung bestanden, PC ESC, Fensterpositionen, Schließen, Minimieren/Wiederherstellen, Regression und Systemtests bestätigt. Mittlere Maustaste weiterhin separat offen. GitHub-Prüfung: [{"name":"Application checks","status":"completed","conclusion":"success"}]. Phase 2 kann unabhängig begonnen werden; keine Stable-Freigabe.
+
+## Geplante Änderungen 0.56.7.20.21 – Sammlung während Phase 2 (noch nicht umgesetzt)
+1. Alle Maße einschließlich eigener Maße und Hilfsmaße ausblenden.
+2. Gemeinsame Verwaltung ausgeblendeter und gelöschter Maße mit Maßwert, Maßart, Ansicht und Ausrichtung.
+3. Eigene Maße wiederholt erstellen ohne Fensterneustart; Übernehmen bleibt offen, Fertig schließt.
+4. Bearbeitung vorhandener Maße nach erfolgreicher Übernahme schließen; bei Fehler offen lassen.
+5. Kontextmenükopf mit aktuellem Wert, Ursprung, Maßart, Maßfunktion, Sperrstatus.
+6. Optionale T/A-Kennzeichnung im Bearbeitungsmodus, nicht im Ausdruck.
+7. Bearbeitungsfenster eindeutig einem Maß zuordnen, kein ungefragter Wechsel.
+8. Punktgleichheit (Koinzidenz) einheitlich benennen.
+9. Übernehmen/Fertig/Schließen vereinheitlichen.
+10. Vorschau ausgeblendeter und gelöschter Maße blau gestrichelt mit Maßhilfslinien und Bezugspunkten.
+11. Gelöschte eigene Maße wiederherstellen, ohne alte Abhängigkeiten unbemerkt zu reaktivieren.
+Phase 2 läuft; P48 iPad ESC und mittlere Maustaste weiterhin separat offen. Keine Codeänderung oder Stable-Freigabe.
