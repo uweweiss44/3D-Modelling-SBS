@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 10.12.2026 | Development: 0.56.7.20.20 | Stable: 0.56.7.19
+Stand: 10.12.2026 | Development: 0.56.7.20.21 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -157,3 +157,5 @@ Weitere geplante Änderungen .20.21:
 15. Eigene Maße Undo/Redo korrigieren.
 16. Zusammenspiel der Änderungshistorien prüfen und vereinheitlichen; Winkelhistorie separat prüfen.
 17. Automatische Regressionstests für gemeldete Fehlerfälle ergänzen. Schnittgeometrie (Punkt 12) höchste Priorität. Ursachen noch nicht verifiziert. Code unverändert.
+
+- .20.21 Arbeitspaket 1, Punkt 12: toleranzbasierte Vertex-Zuordnung, Unterteilung überlappender Kanten und Unterdrückung koplanarer interner Kanten, mittlere Flächentiefe, Ausschluss vollständig abgeschnittener Zellen vor Flächenerzeugung. Gezielter synthetischer Nahttest und JS-Syntax bestanden. Browserprüfung, numerische Schnittflächenregression und alle Schnittarten noch offen; keine Stable-Freigabe. Punkte 13–17 und Bedienkomfort bleiben offen.
