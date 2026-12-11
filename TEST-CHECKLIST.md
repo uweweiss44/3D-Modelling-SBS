@@ -146,3 +146,5 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 10. Vorschau ausgeblendeter und gelöschter Maße blau gestrichelt mit Maßhilfslinien und Bezugspunkten.
 11. Gelöschte eigene Maße wiederherstellen, ohne alte Abhängigkeiten unbemerkt zu reaktivieren.
 Phase 2 läuft; P48 iPad ESC und mittlere Maustaste weiterhin separat offen. Keine Codeänderung oder Stable-Freigabe.
+
+- Änderungspunkt 12 (.20.21), hohe Priorität: Nutzer meldet sporadische falsche Kanten bzw. möglicherweise falsche Schnittflächen im 3D-Modell, Screenshot geneigter Vollschnitt A–A, α=30°, β=0°. Interne Zellgrenzen als mögliche Ursache (nicht verifiziert). Schnittflächenvereinigung, echte Außen-/Knickkanten, Schraffur, numerische Flächenberechnung und 2D/3D-Konsistenz für alle fünf Schnittarten und verschiedene Winkel/Positionen prüfen. Keine Codeänderung während Phase 2.
