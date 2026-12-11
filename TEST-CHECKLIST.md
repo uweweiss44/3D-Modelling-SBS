@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 10.12.2026 | Development: 0.56.7.20.23 | Stable: 0.56.7.19
+Stand: 10.12.2026 | Development: 0.56.7.20.24 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -178,3 +178,5 @@ Weitere geplante Änderungen .20.21:
 
 - .20.23 Bedienprüfung: 19/19 bestätigt, 0 offen, 0 Fehler, einschließlich Systemtests und Speicherung der Ansichtsauswahl.
 22. Vorgeschlagene einheitliche Menüumschaltung: erster Klick öffnet, erneuter Klick schließt, blaue Kennzeichnung synchronisieren, Position/Einstellungen erhalten, andere Fenster unberührt, Klick auf Fenster bringt es nach vorne. Noch nicht umgesetzt; bei minimierten Fenstern und ungespeicherten Eingaben Verhalten gesondert prüfen. Für Bedienkomfort .20.25 vorgesehen. Keine Stable-Freigabe.
+
+- .20.24 Punkte 13–16 implementiert, Punkt 17 teilweise: gemeinsame Geometrie-/Maßeinstellungs-Historie (200 Zustände, inklusive Sperren, Bedingungen, eigene Maße, Abhängigkeiten), beide bisherigen Undo/Redo-Schaltflächen verwenden dieselben Stapel; Winkelhistorie pro Schnitt-ID separat. Neue Änderung verwirft Redo, Ersetzen beim Import leert Haupthistorie. Drei Kopierisolationstests ergänzt, keine vollständigen automatischen Bedienablauftests. JS-Syntax bestanden. Browserprüfung offen, insbesondere Winkelwechsel, wiederholte Eingaben, Import und veraltete Bearbeitungsfenster. Historie nicht dauerhaft gespeichert. Stable unverändert. Punkte 20 und 22 weiterhin offen.
