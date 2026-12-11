@@ -1,5 +1,5 @@
 # Zentrale Prüfliste – 3D-Modelling SBS
-Stand: 10.12.2026 | Development: 0.56.7.20.22 | Stable: 0.56.7.19
+Stand: 10.12.2026 | Development: 0.56.7.20.23 | Stable: 0.56.7.19
 
 Status: BESTANDEN = vom Nutzer bestätigt; FEHLER = beobachteter Fehler; NACHPRÜFUNG = nach Korrektur erneut testen; OFFEN = noch nicht bestätigt; TEILWEISE = Umsetzung unvollständig; NICHT UMGESETZT = Entwicklungsaufgabe, kein bestandener Test.
 
@@ -173,3 +173,5 @@ Weitere geplante Änderungen .20.21:
 - Ergänzung Punkt 20: .20.22 Nutzer meldet Werte über 15 mm abgewiesen; 12 mm erfolgreich, 20 mm und 23,1 mm nachweislich abgewiesen (X20/X16,9 bei 23,1). Feste Rasterreihenfolge und irreführende Mindestabstandsmeldung prüfen; tatsächliche Grenze zwischen 15 und 20 noch nicht verifiziert. Regressionstests für 12, 15, 16, 19,9, 20, 20,1 und 23,1 mm bei zulässiger Geometrie und unveränderten übrigen Bedingungen ergänzen. Keine Codeänderung.
 
 - .20.22 Bedienprüfung: alle 27/27 Punkte bestätigt, keine offenen oder fehlerhaften Punkte innerhalb dieser Prüfliste. Punkt 20 parametrische Geometrie separat offen; numerische Schnittflächenprüfung und vollständige transparente Mehrschichtdarstellung weiterhin offen. Nutzer fragt nach Auswahl der Ansicht rechts unten auf dem Zeichnungsblatt; separate Auswahl derzeit nicht vorhanden, als möglicher Bedienkomfortpunkt zur Abstimmung. Keine Codeänderung oder Stable-Freigabe.
+
+21. .20.23 implementiert: unabhängige Auswahl rechts unten (Schnittprojektion, 3D ohne/mit Schnitt, Hilfsansicht, leer), separate 3D-Darstellungsart, feste isometrische Orientierung, automatische Größenbegrenzung für neue Ansichten, lokale Speicherung; Transparenz und Kantenoptionen gemeinsam mit Hauptansicht, bisheriger Schnittansicht-Schalter bleibt übergeordnet. JS-Syntax bestanden; praktische Prüfung offen. Änderungshistorie auf .20.24 und Bedienkomfort auf .20.25 verschoben. Punkt 20 weiterhin offen. Stable unverändert.
