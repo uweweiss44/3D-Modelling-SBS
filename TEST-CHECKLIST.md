@@ -148,3 +148,12 @@ Bedienstandard: explizite Ein/Aus-Auswahl für vergleichbare Funktionen; weitere
 Phase 2 läuft; P48 iPad ESC und mittlere Maustaste weiterhin separat offen. Keine Codeänderung oder Stable-Freigabe.
 
 - Änderungspunkt 12 (.20.21), hohe Priorität: Nutzer meldet sporadische falsche Kanten bzw. möglicherweise falsche Schnittflächen im 3D-Modell, Screenshot geneigter Vollschnitt A–A, α=30°, β=0°. Interne Zellgrenzen als mögliche Ursache (nicht verifiziert). Schnittflächenvereinigung, echte Außen-/Knickkanten, Schraffur, numerische Flächenberechnung und 2D/3D-Konsistenz für alle fünf Schnittarten und verschiedene Winkel/Positionen prüfen. Keine Codeänderung während Phase 2.
+
+## Phase 2 – Gesamtbedienprüfung 0.56.7.20.20
+79 Punkte: 60 bestätigt, 11 nicht geprüft, 8 Fehler. Fehler: 55 Aus-/Einblenden, 63 Maßänderung Undo, 64 Redo, 65 Bedingungsänderung Undo, 66 Redo, 67 eigene Maße Undo/Redo, 74 Schnittansichten, 75 3D-Modell. Nicht geprüft: 7 Punktgleichheit, 9 Winkelbedingung, 39 Hilfsmaß aus Abhängigkeiten, 41 Hilfsmaß nicht direkt editierbar, 42 Rückwandlung Standard, 43 theoretisch genau Darstellung, 44 ohne allgemeine Toleranz, 62 fehlende Maße (bekannte Implementierungslücke), 68 Winkel Undo, 69 Winkel Redo, 70 schnittbezogene Winkelhistorie. Alle übrigen Punkte bestätigt, einschließlich Systemtests. Keine Stable-Freigabe.
+Weitere geplante Änderungen .20.21:
+13. Maßänderung Undo/Redo korrigieren.
+14. Bedingungen Undo/Redo korrigieren.
+15. Eigene Maße Undo/Redo korrigieren.
+16. Zusammenspiel der Änderungshistorien prüfen und vereinheitlichen; Winkelhistorie separat prüfen.
+17. Automatische Regressionstests für gemeldete Fehlerfälle ergänzen. Schnittgeometrie (Punkt 12) höchste Priorität. Ursachen noch nicht verifiziert. Code unverändert.
