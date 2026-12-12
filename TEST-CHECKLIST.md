@@ -193,3 +193,5 @@ Weitere geplante Änderungen .20.21:
 31. Bearbeitetes Maß blau hervorheben.
 32. Schnittblickrichtung je Schnitt umkehrbar, Pfeile, Projektion, Materialabtrag und 3D konsistent, JSON und Historie berücksichtigen.
 - Punkte 23–32 vorgeschlagen, nicht implementiert. Farbkonzept blau Auswahl, orange Vorschlag, rot Konflikt, grau deaktiviert. Vorschlag: .20.24.1 Fehler 33, .20.25 Maßverwaltung/Menüs/kompakte Listen, .20.26 parametrische Geometrie, .20.27 Bedingungen/Geometrieauswahl, .20.28 Schnittblickrichtung. Reihenfolge noch abzustimmen.
+
+- .20.24.1 Fehler 33: Nutzer bestätigt fehlendes Undo der Schnittposition in Zeichnungsblatt und 3D. Schnittliste und Auswahl in Haupthistorie aufgenommen, Schnittparameter außer Winkel sowie CRUD erfasst, Positionsregler per Pointer-Geste gruppiert, sync nach Wiederherstellung. Zusätzlicher Schnittkopie-Systemtest, JS-Syntax bestanden. Winkelhistorie bleibt separat; Wechselwirkung mit vollständigen Schnittsnapshots noch zu prüfen. Praktische Prüfung offen, Stable unverändert.
