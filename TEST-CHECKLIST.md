@@ -180,3 +180,16 @@ Weitere geplante Änderungen .20.21:
 22. Vorgeschlagene einheitliche Menüumschaltung: erster Klick öffnet, erneuter Klick schließt, blaue Kennzeichnung synchronisieren, Position/Einstellungen erhalten, andere Fenster unberührt, Klick auf Fenster bringt es nach vorne. Noch nicht umgesetzt; bei minimierten Fenstern und ungespeicherten Eingaben Verhalten gesondert prüfen. Für Bedienkomfort .20.25 vorgesehen. Keine Stable-Freigabe.
 
 - .20.24 Punkte 13–16 implementiert, Punkt 17 teilweise: gemeinsame Geometrie-/Maßeinstellungs-Historie (200 Zustände, inklusive Sperren, Bedingungen, eigene Maße, Abhängigkeiten), beide bisherigen Undo/Redo-Schaltflächen verwenden dieselben Stapel; Winkelhistorie pro Schnitt-ID separat. Neue Änderung verwirft Redo, Ersetzen beim Import leert Haupthistorie. Drei Kopierisolationstests ergänzt, keine vollständigen automatischen Bedienablauftests. JS-Syntax bestanden. Browserprüfung offen, insbesondere Winkelwechsel, wiederholte Eingaben, Import und veraltete Bearbeitungsfenster. Historie nicht dauerhaft gespeichert. Stable unverändert. Punkte 20 und 22 weiterhin offen.
+
+- .20.24 Bedienprüfung: 35/36 bestätigt, 0 offen, Fehler 33 Schnittansichten nach Rückgängig nicht korrekt; Reproduktion und Korrektur offen. Keine Stable-Freigabe.
+23. Bedingungen nach Hinzufügen sofort in Liste aktualisieren.
+24. Anzeigemodi alle/ausgewählte/keine Bedingungen.
+25. Linksklick auf Geometriekante zeigt zugehörige Bedingungen (Auswahlkonflikte mit Maßbearbeitung vermeiden).
+26. Verknüpfte Maße einer Linie oder Geometrie anzeigen.
+27. Bei Bearbeitung nur betreffende Bedingung anzeigen, danach vorherigen Modus wiederherstellen; Konflikte weiterhin erkennbar.
+28. Vorschläge mit orangefarbiger Geometriehervorhebung.
+29. Vorschläge einzeln anwählen, keine automatische Übernahme.
+30. Dynamisch kompakte Auswahllisten.
+31. Bearbeitetes Maß blau hervorheben.
+32. Schnittblickrichtung je Schnitt umkehrbar, Pfeile, Projektion, Materialabtrag und 3D konsistent, JSON und Historie berücksichtigen.
+- Punkte 23–32 vorgeschlagen, nicht implementiert. Farbkonzept blau Auswahl, orange Vorschlag, rot Konflikt, grau deaktiviert. Vorschlag: .20.24.1 Fehler 33, .20.25 Maßverwaltung/Menüs/kompakte Listen, .20.26 parametrische Geometrie, .20.27 Bedingungen/Geometrieauswahl, .20.28 Schnittblickrichtung. Reihenfolge noch abzustimmen.
